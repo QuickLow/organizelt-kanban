@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OrganizeIt — Mini Kanban Board
 
-## Getting Started
+Aplikasi manajemen tugas sederhana berbasis **Next.js** dan siap deploy ke **Vercel**, dibuat untuk membantu tim kecil (5 orang) melacak progres tugas secara visual tanpa tenggelam di chat.
 
-First, run the development server:
+## Fitur Utama
+
+- **3 Kolom Permanen**:
+  - `Akan Dikerjakan`
+  - `Sedang Dikerjakan`
+  - `Selesai`
+- **CRUD Kartu Tugas Sederhana**:
+  - **Buat**: Tambah tugas baru cukup dengan **Judul Tugas** (otomatis masuk ke kolom *Akan Dikerjakan*).
+  - **Edit**: Ubah judul tugas langsung di dalam kartu.
+  - **Hapus**: Hapus tugas dengan konfirmasi cepat di dalam kartu.
+- **Pindah Status Dua Cara**:
+  - Gunakan **dropdown status** langsung di dalam kartu (mudah di desktop maupun mobile/tablet).
+  - Atau gunakan **drag-and-drop** antar kolom.
+- **Penyimpanan Lokal Otomatis**: Tugas tersimpan di `localStorage` browser sehingga tidak hilang saat halaman di-refresh.
+
+## Menjalankan Secara Lokal
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) di browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy ke Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Proyek ini tidak membutuhkan konfigurasi environment variable tambahan. Hubungkan repositori ke Vercel atau jalankan `vercel` CLI untuk langsung men-deploy.
