@@ -1,6 +1,6 @@
 # OrganizeIt — Mini Kanban Board
 
-Aplikasi manajemen tugas sederhana berbasis **Next.js** dan siap deploy ke **Vercel**, dibuat untuk membantu tim kecil (5 orang) melacak progres tugas secara visual tanpa tenggelam di chat.
+Aplikasi manajemen tugas sederhana berbasis **Next.js**, dibuat untuk membantu tim kecil (5 orang) melacak progres tugas secara visual tanpa tenggelam di chat.
 
 ## Fitur Utama
 
